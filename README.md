@@ -1,158 +1,17 @@
-# Matemática
-Algumas questões de matemática com soluções analíticas e numéricas.
+# Matematica
 
-Simulações Numéricas de problemas interessantes de Matemática e Estatistíca
+Questões de matemática com soluções analíticas e numéricas em notebooks: fractais, probabilidade geométrica, Project Euler e estatística.
 
+## O que é
 
-## [Problema beecrowd Nº 1435 - Matriz Quadrada I](https://github.com/rafaeldjsm/Matematica/blob/main/beecrowd_1435.ipynb)
+Notebooks de problemas de matemática resolvidos de forma analítica e numérica.
 
-### Escreva um algoritmo que leia um inteiro N (0 ≤ N ≤ 100), correspondente a ordem de uma matriz M de inteiros, e construa a matriz de acordo com o exemplo abaixo.
+## Destaques
 
-> Entrada
->>A entrada consiste de vários inteiros, um valor por linha, correspondentes as ordens das matrizes a serem construídas. O final da entrada é marcado por um valor de ordem igual a zero (0).
+- `fract_julia.ipynb` — conjuntos de Julia e Mandelbrot (também na seção Curiosidades matemáticas do site)
+- `Seg_lin_proba.ipynb` — distância média entre dois pontos aleatórios no quadrado (constante de Robbins, Monte Carlo)
+- Project Euler, primos truncáveis, frações com cancelamento de dígitos, ajuste de distribuições
 
-> Saída
->> Para cada inteiro da entrada imprima a matriz correspondente, de acordo com o exemplo. Os valores das matrizes devem ser formatados em um campo de tamanho 3 justificados à direita e separados por espaço. Após o último caractere de cada linha da matriz não deve haver espaços em branco. Após a impressão de cada matriz deve ser deixada uma linha em branco.
+## Como rodar
 
-## [O Problema do rato no labirinto](https://github.com/rafaeldjsm/Matematica/blob/main/caminhoab_90g.ipynb)
-
->Ajude um rato a encontrar um pedaço de queijo num labirinto como o do desenho da figura 1: Um labirinto desses pode ser representado por uma matriz retangular L, cujo elemento $L[i][j]$ vale 0 ou −1 conforme a casa correspondente do labirinto seja uma passagem livre ou uma parede, respectivamente.
->Suponha que, a cada passo, o rato possa se deslocar de apenas uma casa na vertical ou na horizontal.
-
-<p align="center">
-  <img src ='https://raw.githubusercontent.com/rafaeldjsm/Matematica/master/imagens/rato_labirinto.PNG' width=500px></p>
-
-### Saída de Dados 
-
->A saída do seu programa deve ser uma lista de coordenadas que comece pela posição inicial do rato e termine na posição inicial do queijo. Essa sequencia de coordenadas deve indicar o caminho mais curto para o rato chegar ao queijo.
-
-## [O Problema do rato no labirinto - Caminho Diagonal](https://github.com/rafaeldjsm/Matematica/blob/main/caminhoab_diag.ipynb)
-
-### Neste caso vamos considerar um problema alternativo em que é possível a locomoção nas casas horizontais, verticais e diagonais.
-
->Ajude um rato a encontrar um pedaço de queijo num labirinto como o do desenho da figura 1: Um labirinto desses pode ser representado por uma matriz retangular L, cujo elemento $L[i][j]$ vale 0 ou −1 conforme a casa correspondente do labirinto seja uma passagem livre ou uma parede, respectivamente.
-
-<p align="center">
-  <img src ='https://raw.githubusercontent.com/rafaeldjsm/Matematica/master/imagens/rato_labirinto2.PNG' width=500px></p>
- 
-
-<table align="center" border="1" class="centerTable">
-  <thead>
-    <tr style="text-align: center;">
-      <th></th>
-      <th>0</th>
-      <th>1</th>
-      <th>2</th>
-      <th>3</th>
-      <th>4</th>
-      <th>5</th>
-      <th>6</th>
-      <th>7</th>
-      <th>8</th>
-      <th>9</th>
-      <th>10</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>12</td>
-      <td>11</td>
-      <td>-1</td>
-      <td>-1</td>
-      <td>8</td>
-      <td>7</td>
-      <td>6</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>0</td>
-      <td>-1</td>
-      <td>10</td>
-      <td>9</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>5</td>
-      <td>-1</td>
-      <td>-1</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>0</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>4</td>
-      <td>0</td>
-      <td>-1</td>
-    </tr>
-    <tr>
-      <th>3</th>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>-1</td>
-      <td>3</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <th>5</th>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>-1</td>
-      <td>0</td>
-      <td>1</td>
-    </tr>
-  </tbody>
-</table>
-
-<p align="center" color = "bold">Figura 2 - Matriz</p>
-
-
-### Saída de Dados 
-
->A saída do seu programa deve ser uma lista de coordenadas que comece pela posição inicial do rato e termine na posição inicial do queijo. Essa sequencia de coordenadas deve indicar o caminho mais curto para o rato chegar ao queijo.
-
-
-
-## [Gaussian Prime Ring](https://github.com/rafaeldjsm/Matematica/blob/main/gaussian_ring.ipynb)
-
-> In the ring of Gaussian integers (a+bi, where a, b are integers), a lot of the ordinary primes can be factored into Gaussian primes, e.g. 5=(2+i)(2-i). Here are the Gaussian primes with norm less than 1000.
-![Fermat Linkedin](https://github.com/rafaeldjsm/Matematica/blob/main/imagens/Capturar_gassian_ring.PNG)
-
-[Reference](https://mathworld.wolfram.com/GaussianPrime.html)
+Abra os notebooks no Jupyter/Colab e execute as células em ordem. Alguns notebooks antigos podem não ter texto explicativo; as figuras do site foram refeitas a partir dos parâmetros daqui, com mudanças declaradas lá.
