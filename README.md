@@ -1,25 +1,3 @@
-# README proposto — repositório Matematica (não publicado)
-
-Proposta preparada localmente em 22/12/2026, a partir do inventário de
-22/12/2026 (26 notebooks). **Não substitui o README atual**; é só o texto
-candidato para quando Rafael aprovar publicar. O README atual indexa só
-3 notebooks (beecrowd 1435 e os dois do rato no labirinto); esta proposta
-lista os 26 com links relativos e cria a seção de versões melhoradas.
-
-Antes de publicar, conferir:
-
-1. Os nomes `Digit_canceling_fractions_sol2.ipynb` e
-   `Digit_canceling_fractions_sol3.ipynb`, expandidos da abreviação do
-   inventário.
-2. Os nomes dos arquivos da pasta `melhorados/` abaixo são **propostos**;
-   ajustar aos nomes reais das versões melhoradas quando elas entrarem
-   no repositório.
-3. Se algum notebook entrou ou saiu do repositório depois de 22/12/2026.
-
-Tudo abaixo da linha é o conteúdo proposto do README.
-
----
-
 # Matematica
 
 Questões de matemática com soluções analíticas e numéricas em notebooks:
@@ -40,6 +18,15 @@ pasta `melhorados/`.
 | Primos como soma de dois quadrados | [gaussian_ring_melhorado.ipynb](melhorados/gaussian_ring_melhorado.ipynb) | [gaussian_ring.ipynb](gaussian_ring.ipynb) |
 | Visualizações de `x & y` (AND bit a bit) | [graph_bitwise_and_melhorado.ipynb](melhorados/graph_bitwise_and_melhorado.ipynb) | [graph_bitwise_and.ipynb](graph_bitwise_and.ipynb) |
 | Binomial, aproximação normal e modelo CESPE/CEBRASPE | [bin_aprox_gauss_melhorado.ipynb](melhorados/bin_aprox_gauss_melhorado.ipynb) | [bin_aprox_gauss.ipynb](bin_aprox_gauss.ipynb) |
+
+## Artigo: marcar no Cebraspe
+
+A pasta [`marcar-no-cebraspe/`](marcar-no-cebraspe/) traz o artigo sobre a
+decisão de marcar itens certo/errado quando a probabilidade de acerto passa
+de 50%, com a simulação documentada em
+[`simulacao_certo_errado.py`](marcar-no-cebraspe/simulacao_certo_errado.py).
+Versão publicada no site:
+[Marcar no Cebraspe](https://rafaeldjsm.github.io/notas/marcar-no-cebraspe.html).
 
 ## Índice completo
 
