@@ -6,13 +6,13 @@ Repositório recomendado: **Matematica**. O tema é probabilidade e decisão sob
 
 ## O texto
 
-Uma vez trabalhei dando aula de RLM e estatística para um site de concursos e fiz um artigo maneiro sobre isso.
+Desde que comecei minha trajetória em concursos públicos, tanto estudando quanto dando aula, eu sempre falava o quanto era importante saber "chutar".
 
 Já vi muita gente, e até professor, falando: "se tem dúvida, no CESPE, melhor não marcar para não perder pontos". Eu ouvia isso e pensava: cara, como podem ser tão enviesados pelo medo?
 
-A dúvida de todo mundo era a mesma: na prova do Cebraspe, onde uma errada anula uma certa, vale a pena chutar ou deixar em branco?
+A dúvida de todo mundo era a mesma: na prova do Cebraspe, onde uma errada anula uma certa, vale a pena chutar ou deixar em branco? A resposta é que não tem resposta única. Depende da sua esperança matemática.
 
-A resposta que eu mostrei no artigo é que não tem resposta única. Depende da sua esperança matemática.
+Foi dando aula de RLM e estatística para um site de concursos que escrevi um artigo sobre isso.
 
 ### 1. Quando você não tem certeza nenhuma, sua esperança é zero
 
