@@ -12,7 +12,6 @@ Já vi muita gente, e até professor, falando: "se tem dúvida, no CESPE, melhor
 
 A dúvida de todo mundo era a mesma: na prova do Cebraspe, onde uma errada anula uma certa, vale a pena chutar ou deixar em branco? A resposta é que não tem resposta única. Depende da sua esperança matemática.
 
-Foi dando aula de RLM e estatística para um site de concursos que escrevi um artigo sobre isso.
 
 ### 1. Quando você não tem certeza nenhuma, sua esperança é zero
 
