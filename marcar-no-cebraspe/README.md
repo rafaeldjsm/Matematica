@@ -1,10 +1,5 @@
 # Marcar ou deixar em branco no Cebraspe?
 
-## Onde este artigo mora
-
-Repositório recomendado: **Matematica**. O tema é probabilidade e decisão sob incerteza, com simulação em Python, e conversa com as curiosidades matemáticas do site. O repositório Quant é de análise quantitativa de investimentos; misturar estratégia de prova lá diluiria os dois.
-
-## O texto
 
 Desde que comecei minha trajetória em concursos públicos, tanto estudando quanto dando aula, eu sempre falava o quanto era importante saber "chutar".
 
@@ -48,7 +43,19 @@ A regra geral é simples: esperança por item = 2p - 1, onde p é sua probabilid
 
 Números da simulação em `simulacao_certo_errado.py`, distribuição binomial exata, sem sorteio.
 
-### 3. O corte muda a utilidade: variância também decide
+### 3. Simulando a prova inteira: histograma e distribuição teórica
+
+Uma coisa é a esperança de um item isolado. Outra é a distribuição da nota quando você marca a prova toda. Para enxergar isso, simulei uma prova ilustrativa de 120 itens, todos marcados, com probabilidades de acerto variadas: 60 itens a 90%, 30 a 75%, 20 a 65% e 10 a 55%. Sorteei 100 mil provas por Monte Carlo e montei o histograma das notas líquidas. Por cima, a distribuição teórica exata, que com probabilidades diferentes por item é a de Poisson-binomial, calculada por convolução.
+
+![Histograma de 100 mil provas Cebraspe simuladas com a distribuição teórica exata sobreposta](histograma_simulacao_cebraspe.png)
+
+*Simulação ilustrativa, não resultado de prova real: 100 mil provas sorteadas de 120 itens marcados, com probabilidades de acerto de 55% a 90%. As barras são as frequências simuladas; a linha, a distribuição teórica exata. Código executável em `simulacao_prova_cebraspe.ipynb`, nesta pasta.*
+
+A média teórica é 70 pontos e o desvio-padrão, cerca de 8,5. A simulação reproduz os dois: média de 70,01 e desvio de 8,48. Contra um corte ilustrativo de 60 pontos, a probabilidade teórica de passar é de 90,0%, e a simulada, 90,2%. A diferença é ruído de amostragem.
+
+O ponto que interessa: mesmo marcando tudo acima de 50%, a nota oscila bastante em torno da média. É essa oscilação que faz a distância até o corte importar tanto quanto a esperança. A esperança diz para onde a nota tende; o desvio diz o quanto ela pode fugir disso numa prova só.
+
+### 4. O corte muda a utilidade: variância também decide
 
 Esperança não é tudo, porque aprovação não é linear na nota. É uma função degrau: abaixo do corte, zero; acima, dentro. Isso muda a leitura da variância.
 
@@ -58,11 +65,19 @@ Esperança não é tudo, porque aprovação não é linear na nota. É uma funç
 
 Há ainda mínimos por bloco em muitos editais. Item em bloco onde você já bateu o mínimo com folga e item em bloco apertado não valem a mesma coisa, mesmo com a mesma probabilidade.
 
-### 4. Calibre a sua confiança, com registro
+### 5. Calibre a sua confiança, com registro
 
 Tudo isso depende de um número que ninguém conhece de cabeça: a sua probabilidade real quando você diz "tenho 70% de certeza". A maioria das pessoas é mal calibrada, confiante demais.
 
 O antídoto é registro. Em simulados e questões de treino, anote a confiança antes de ver o gabarito: 50, 60, 70, 80, 90%. Depois de algumas centenas de itens, compare: dos itens em que você disse 70%, acertou quantos? Se acertou 55%, sua régua está torta e a decisão de marcar muda. Confiança calibrada é o que transforma a fórmula em estratégia.
+
+### 6. Meu bizu na hora da prova
+
+Quando tenho um bom nível de certeza, marco logo o item que acho correto e sigo em frente, sem gastar tempo com o que já está resolvido.
+
+Quando bate a dúvida, eu não deixo aquilo solto na cabeça. Escrevo um **C**e, um C grande com um e pequeno ao lado, quando estou pendendo para certo. E escrevo um **E**c, um E grande com um c pequeno, quando estou pendendo para errado.
+
+A letra grande é para onde a balança está pesando. A pequena é a dúvida que continua ali. Assim, quando volto no item, não começo do zero: já sei para que lado eu estava inclinado e consigo decidir com mais calma, lembrando da esperança matemática. Se a inclinação passa de 50%, deixar em branco é jogar ponto fora.
 
 ### Conclusão
 
